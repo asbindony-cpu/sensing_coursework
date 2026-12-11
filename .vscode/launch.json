@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Webcam + mock rig (no hardware)",
+      "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py",
+      "args": ["--source", "0", "--rig", "mock", "--object", "A"],
+      "cwd": "${workspaceFolder}", "console": "integratedTerminal"
+    },
+    {
+      "name": "2. Webcam + simulated pan-tilt (closed loop)",
+      "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py",
+      "args": ["--source", "0", "--rig", "sim", "--object", "A"],
+      "cwd": "${workspaceFolder}", "console": "integratedTerminal"
+    },
+    {
+      "name": "3. Synthetic video + simulated rig",
+      "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py",
+      "args": ["--source", "recordings/synthetic_A.mp4", "--rig", "sim", "--object", "A", "--loop"],
+      "cwd": "${workspaceFolder}", "console": "integratedTerminal"
+    },
+    {
+      "name": "4. REAL RIG (edit COM port and camera index)",
+      "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py",
+      "args": ["--source", "1", "--rig", "serial", "--port", "COM5", "--object", "A"],
+      "cwd": "${workspaceFolder}", "console": "integratedTerminal"
+    },
+    {
+      "name": "Run unit tests",
+      "type": "debugpy", "request": "launch", "module": "unittest",
+      "args": ["discover", "tests", "-v"],
+      "cwd": "${workspaceFolder}", "console": "integratedTerminal"
+    }
+  ]
+}

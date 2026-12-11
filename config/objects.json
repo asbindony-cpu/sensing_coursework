@@ -1,0 +1,50 @@
+{
+  "A": {
+    "name": "Object A - orange tennis ball",
+    "type": "hsv",
+    "hsv_lower": [
+      8,
+      196,
+      95
+    ],
+    "hsv_upper": [
+      96,
+      255,
+      255
+    ],
+    "min_area": 150,
+    "min_circularity": 0.7,
+    "fill_holes": false,
+    "dark_pattern": false,
+    "min_solidity": 0.85,
+    "open_kernel": 5
+  },
+  "B": {
+    "name": "Object B - stress-ball football",
+    "type": "hsv",
+    "hsv_lower": [
+      0,
+      0,
+      180
+    ],
+    "hsv_upper": [
+      179,
+      60,
+      255
+    ],
+    "min_area": 150,
+    "min_circularity": 0.6,
+    "fill_holes": true,
+    "dark_pattern": true,
+    "min_solidity": 0.7,
+    "open_kernel": 11
+  },
+  "C": {
+    "name": "Object C - textured non-spherical object (ORB features)",
+    "type": "orb",
+    "template": "config/object_c_template.png",
+    "n_features": 800,
+    "ratio": 0.75,
+    "min_inliers": 12
+  }
+}

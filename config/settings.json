@@ -1,0 +1,47 @@
+{
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "fps": 30
+  },
+  "processing_width": 640,
+  "filter": {
+    "mode": "kalman",
+    "accel_std": 1500.0,
+    "meas_std": 4.0,
+    "lead_time_s": 0.08,
+    "max_coast_frames": 12,
+    "gate_px": 120,
+    "ema_alpha": 0.4
+  },
+  "controller": {
+    "kp": 2.5,
+    "ki": 1.0,
+    "kd": 0.08,
+    "deadband": 0.03,
+    "max_rate": 1.5,
+    "pan_sign": 1,
+    "tilt_sign": 1,
+    "pan_limits": [
+      -1.0,
+      1.0
+    ],
+    "tilt_limits": [
+      -1.0,
+      1.0
+    ]
+  },
+  "serial": {
+    "baud": 115200,
+    "max_rate_hz": 40,
+    "ack_timeout_s": 0.15,
+    "min_delta": 0.004,
+    "keepalive_s": 0.7
+  },
+  "sim": {
+    "view_fraction": 0.5,
+    "servo_time_constant_s": 0.08,
+    "servo_max_rate": 3.0,
+    "latency_s": 0.05
+  }
+}
