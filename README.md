@@ -1,10 +1,12 @@
+LINK FOR THE EXPLANATION VIDEO IN YOUTUBE LINK:https://youtu.be/nphvVwH7Q_o?feature=shared
+
 # Pan-Tilt Object Tracker — PDE4446 Sensing and Control
 
 A Python + OpenCV vision system that detects an object in a USB camera feed and
 drives a pan-tilt servo rig (Arduino running the fixedto keep the
 object centred in the frame.
 
-**Author:** Asbin Dony A — MSc Robotics, Middlesex University Dubai
+**Author:** Asbin Dony A  (M01155024)— MSc Robotics, Middlesex University Dubai
 
 | Object | What | Detection method |
 |---|---|---|
